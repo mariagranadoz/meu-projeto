@@ -1,0 +1,69 @@
+```html
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>CarsArapa</title>
+<meta name="description" content="Site exemplo com CSS, JS e imagens." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+<header>
+<div class="brand">
+<div class="logo">S</div>
+<div>
+<div style="font-weight:800">Site Simples</div>
+<small style="color:#64748b">Exemplo: HTML + CSS + JS + IMG</small>
+</div>
+</div>
+
+
+<nav>
+<a href="#">Início</a>
+<a href="#gallery">Galeria</a>
+<a href="#about">Sobre</a>
+<a href="#contact">Contato</a>
+</nav>
+
+
+<div style="display:flex;gap:8px;align-items:center">
+<button class="btn btn-ghost" id="themeToggle">Toggle tema</button>
+<button class="btn btn-primary" id="openMenu">Menu</button>
+</div>
+</header>
+
+
+<section class="hero-card hero">
+<div>
+<h1>Site exemplo — pronto para customizar</h1>
+<p>Um template simples com estilo moderno, uma pequena galeria e JavaScript para interações. Use-o como base para seu projeto.</p>
+<div class="actions">
+<button class="btn btn-primary" id="showGallery">Ver galeria</button>
+<button class="btn btn-ghost" id="downloadBtn">Baixar</button>
+</div>
+</div>
+
+
+<aside>
+<img src="img/placeholder.svg" alt="placeholder" />
+</aside>
+</section>
+
+
+<section id="gallery">
+<h2>Galeria</h2>
+<div class="gallery">
+<div class="card">
+<img src="carro3232.jpg" alt="foto1"/>
+<h3>Foto 1</h3>
+<p>Legenda curta para a imagem 1.</p>
+<button class="btn btn-ghost open-img" data-src="foto1">Ampliar</button>
+</div>
+
+
+<div class="card">
+<img src="img/foto2.svg" alt="foto2"/>
+<h3>Foto 2</h3>
+<p>Legenda curta para a imagem 2.</p>
